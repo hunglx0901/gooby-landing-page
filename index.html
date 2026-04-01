@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-tertiary": "#ffffff",
+              "on-background": "#261812",
+              "on-primary-container": "#582100",
+              "tertiary-container": "#d6891d",
+              "inverse-surface": "#3d2d26",
+              "tertiary": "#875200",
+              "primary": "#FF6D00",
+              "on-secondary-container": "#4a148c",
+              "primary-fixed": "#ffdbcb",
+              "primary-container": "#FF6D00",
+              "surface-bright": "#fff8f6",
+              "on-primary": "#ffffff",
+              "on-secondary-fixed": "#280056",
+              "surface": "#fff8f6",
+              "primary-fixed-dim": "#ffb692",
+              "on-tertiary-container": "#4a2b00",
+              "on-tertiary-fixed": "#2b1700",
+              "secondary": "#7345b6",
+              "on-secondary": "#ffffff",
+              "on-surface-variant": "#594136",
+              "surface-tint": "#FF6D00",
+              "surface-container": "#ffeae1",
+              "tertiary-fixed": "#ffddba",
+              "secondary-fixed": "#eddcff",
+              "outline": "#8d7164",
+              "on-error-container": "#93000a",
+              "surface-container-low": "#fff1eb",
+              "surface-container-highest": "#f7ddd2",
+              "outline-variant": "#e2bfb0",
+              "on-surface": "#261812",
+              "inverse-on-surface": "#ffede6",
+              "on-tertiary-fixed-variant": "#673d00",
+              "error": "#ba1a1a",
+              "on-error": "#ffffff",
+              "surface-variant": "#f7ddd2",
+              "on-secondary-fixed-variant": "#5a2a9c",
+              "secondary-container": "#b889ff",
+              "surface-dim": "#efd5ca"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .kinetic-gradient {
+        background: linear-gradient(135deg, #FF6D00 0%, #7345b6 100%);
+      }
+      .wash-transition {
+        transition: background-color 0.5s ease;
+      }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface antialiased">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/70 dark:bg-stone-900/70 backdrop-blur-xl transition-all duration-300">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-black italic text-primary font-headline">Gooby</div>
+<div class="hidden md:flex space-x-8 font-headline font-semibold tracking-tight">
+<a class="text-primary border-b-2 border-primary pb-1 hover:scale-105 transition-transform duration-300" href="#">Sản phẩm</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-primary hover:scale-105 transition-transform duration-300" href="#">Câu chuyện</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-primary hover:scale-105 transition-transform duration-300" href="#">Lợi ích</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-primary hover:scale-105 transition-transform duration-300" href="#">Đánh giá</a>
+</div>
+<button class="kinetic-gradient text-on-primary px-6 py-2 rounded-full font-headline font-bold text-sm scale-95 active:duration-100 transition-all hover:scale-105">
+                Mua Gooby Ngay
+            </button>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center pt-20 overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-20" data-alt="a happy laughing baby lying on a soft white blanket wearing a comfortable diaper in a bright sunny room" src="images/hero-bg.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-b from-surface/20 via-surface to-surface"></div>
+</div>
+<div class="max-width-7xl mx-auto px-8 grid grid-cols-1 md:grid-cols-2 gap-12 items-center relative z-10">
+<div class="space-y-8">
+<span class="inline-block px-4 py-1.5 bg-secondary-container text-on-secondary-container rounded-full text-sm font-bold tracking-widest uppercase font-headline">Chăm Sóc Bé Yêu</span>
+<h1 class="text-6xl md:text-8xl font-headline font-extrabold text-on-surface leading-[1.1] -tracking-[0.03em]">
+                    Êm Ái Tuyệt Đối <br/> <span class="text-primary italic">Cùng Gooby</span>
+</h1>
+<p class="text-xl text-on-surface-variant max-w-lg leading-relaxed">
+                    Dòng tã bỉm cao cấp với công nghệ khóa ẩm vượt trội, mang lại sự thoải mái và khô thoáng tối đa cho làn da nhạy cảm của bé.
+                </p>
+<div class="flex items-center gap-6 pt-4">
+<button class="kinetic-gradient text-on-primary px-10 py-4 rounded-full font-headline font-extrabold text-lg shadow-xl shadow-primary/20 hover:scale-105 active:scale-95 transition-all">
+                        Dùng Thử Ngay
+                    </button>
+<button class="flex items-center gap-2 font-headline font-bold text-primary group">
+<span>Khám phá công nghệ</span>
+<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="relative">
+<div class="absolute -top-12 -left-12 w-64 h-64 bg-secondary/10 rounded-full blur-3xl"></div>
+<img class="rounded-[40px] shadow-2xl transform rotate-3 hover:rotate-0 transition-transform duration-700 w-full aspect-[4/5] object-cover" data-alt="Close up of a premium Gooby baby diaper packaging with minimalist aesthetic and soft orange and purple details" src="images/product-package.jpg"/>
+</div>
+</div>
+</section>
+<!-- Product Categories - Bento Grid -->
+<section class="py-32 bg-surface-container-low wash-transition">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-4">
+<div class="space-y-4">
+<h2 class="text-4xl font-headline font-extrabold text-on-surface tracking-tight">Sản Phẩm Cho Bé</h2>
+<div class="h-1.5 w-24 bg-primary rounded-full"></div>
+</div>
+<p class="text-on-surface-variant max-w-xs font-medium">Bảo vệ bé yêu trọn vẹn trong từng giai đoạn phát triển.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6 h-auto md:h-[700px]">
+<!-- Tã Quần - Large Card -->
+<div class="md:col-span-2 md:row-span-2 relative group overflow-hidden rounded-[32px] bg-white min-h-[400px]">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A toddler playing happily wearing a Gooby pull-up diaper pants" src="images/bento-pants.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent"></div>
+<div class="absolute bottom-8 left-8 text-white">
+<h3 class="text-3xl font-headline font-black mb-2">Tã Quần (Pants)</h3>
+<p class="opacity-90 mb-4 font-medium">Năng động &amp; Khô thoáng</p>
+<span class="px-4 py-2 bg-white text-primary rounded-full font-bold text-xs">Xem chi tiết</span>
+</div>
+</div>
+<!-- Tã Dán -->
+<div class="md:col-span-2 relative group overflow-hidden rounded-[32px] bg-secondary-fixed min-h-[300px]">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-80" data-alt="High quality baby tape diapers neatly stacked on a wooden table" src="images/bento-tape.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-r from-secondary/60 to-transparent"></div>
+<div class="absolute bottom-8 left-8 text-white">
+<h3 class="text-2xl font-headline font-black">Tã Dán (Tape)</h3>
+<p class="text-sm">Siêu mềm mại cho bé sơ sinh</p>
+</div>
+</div>
+<!-- Sơ Sinh -->
+<div class="md:col-span-1 relative group overflow-hidden rounded-[32px] bg-tertiary-fixed min-h-[200px]">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 mix-blend-multiply" data-alt="A newborn baby sleeping peacefully wrapped in a soft blanket" src="images/bento-newborn.jpg"/>
+<div class="absolute inset-0 flex items-center justify-center p-6 text-center text-on-tertiary-fixed">
+<div>
+<h3 class="text-xl font-headline font-black">Newborn</h3>
+<p class="text-xs mt-2 uppercase tracking-widest font-bold">Nâng niu khởi đầu</p>
+</div>
+</div>
+</div>
+<!-- Khăn Ướt -->
+<div class="md:col-span-1 relative group overflow-hidden rounded-[32px] bg-primary-fixed min-h-[200px]">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Pack of hypoallergenic baby wipes on a clean surface" src="images/bento-wipes.jpg"/>
+<div class="absolute inset-0 bg-primary/20 backdrop-blur-[2px] flex items-end p-8">
+<h3 class="text-xl font-headline font-black text-on-primary-fixed">Khăn Ướt</h3>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Brand Story -->
+<section class="py-32 bg-surface">
+<div class="max-w-7xl mx-auto px-8 flex flex-col md:flex-row items-center gap-20">
+<div class="flex-1 relative">
+<div class="bg-primary-container/20 absolute -inset-4 rounded-[40px] transform -rotate-2"></div>
+<img class="relative rounded-[40px] shadow-lg w-full object-cover h-[500px]" data-alt="Founder Hùng smiling warmly while holding a baby and showing a Gooby diaper package in a modern clean environment" src="images/founder.jpg"/>
+</div>
+<div class="flex-1 space-y-8">
+<h2 class="text-5xl font-headline font-extrabold text-on-surface leading-tight">Sứ Mệnh <br/><span class="text-secondary">Dành Cho Bé Việt</span></h2>
+<div class="space-y-6 text-lg text-on-surface-variant leading-relaxed">
+<p>Gooby ra đời từ tâm huyết của founder Hùng, với mong muốn mang lại sự chăm sóc tốt nhất cho thế hệ tương lai của Việt Nam thông qua những sản phẩm bỉm tã đạt chuẩn quốc tế.</p>
+<p>Chúng tôi hiểu rằng mỗi em bé xứng đáng được nâng niu bằng sự êm ái nhất. Vì thế, Gooby cam kết không ngừng cải tiến công nghệ để mỗi chiếc tã không chỉ là vật dụng, mà là sự bảo vệ yêu thương dành cho bé yêu của bạn.</p>
+</div>
+<div class="pt-4 flex gap-12">
+<div>
+<div class="text-3xl font-headline font-black text-primary">500k+</div>
+<div class="text-sm font-bold text-on-surface-variant uppercase tracking-widest">Mẹ tin dùng</div>
+</div>
+<div>
+<div class="text-3xl font-headline font-black text-secondary">100%</div>
+<div class="text-sm font-bold text-on-surface-variant uppercase tracking-widest">An toàn cho da</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Benefits Section -->
+<section class="py-24 bg-surface-container-highest rounded-[64px] mx-4 md:mx-8">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="p-10 bg-white rounded-[32px] space-y-6 hover:-translate-y-2 transition-transform duration-300">
+<div class="w-16 h-16 rounded-2xl bg-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary-container text-4xl" data-weight="fill">child_care</span>
+</div>
+<h3 class="text-2xl font-headline font-bold text-on-surface">Chống Hăm Tuyệt Đối</h3>
+<p class="text-on-surface-variant leading-relaxed">Bề mặt 3D thoáng khí giúp da bé luôn khô ráo, ngăn ngừa mẩn đỏ và hăm tã hiệu quả.</p>
+</div>
+<div class="p-10 bg-white rounded-[32px] space-y-6 hover:-translate-y-2 transition-transform duration-300">
+<div class="w-16 h-16 rounded-2xl bg-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-secondary-container text-4xl" data-weight="fill">humidity_low</span>
+</div>
+<h3 class="text-2xl font-headline font-bold text-on-surface">Thấm Hút Vượt Trội</h3>
+<p class="text-on-surface-variant leading-relaxed">Công nghệ lõi nén siêu mỏng nhưng có khả năng khóa chất lỏng lên đến 12 giờ.</p>
+</div>
+<div class="p-10 bg-white rounded-[32px] space-y-6 hover:-translate-y-2 transition-transform duration-300">
+<div class="w-16 h-16 rounded-2xl bg-tertiary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-tertiary-container text-4xl" data-weight="fill">volunteer_activism</span>
+</div>
+<h3 class="text-2xl font-headline font-bold text-on-surface">Vừa Vặn, Linh Hoạt</h3>
+<p class="text-on-surface-variant leading-relaxed">Đai thun co giãn 360 độ mềm mại, giúp bé thoải mái vận động mà không để lại vết hằn.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="py-32">
+<div class="max-w-7xl mx-auto px-8">
+<div class="text-center mb-20 space-y-4">
+<h2 class="text-5xl font-headline font-black text-on-surface italic">Các Mẹ Nói Gì Về Gooby?</h2>
+<p class="text-on-surface-variant font-medium">Sự tin tưởng từ hàng ngàn bà mẹ Việt là động lực to lớn của chúng tôi.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="bg-surface-container-low p-8 rounded-[40px] flex flex-col justify-between">
+<p class="text-lg italic font-medium leading-relaxed mb-8">"Từ khi chuyển sang Gooby, bé nhà mình không còn bị hăm nữa. Bỉm rất mỏng và thấm hút cực tốt qua đêm luôn!"</p>
+<div class="flex items-center gap-4">
+<img class="w-14 h-14 rounded-full object-cover border-2 border-primary" data-alt="Portrait of a happy young Vietnamese mother" src="images/mom1.jpg"/>
+<div>
+<div class="font-headline font-bold text-on-surface">Mẹ Lan Anh</div>
+<div class="text-sm text-on-surface-variant">TP. Hồ Chí Minh</div>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-highest p-8 rounded-[40px] flex flex-col justify-between scale-105 shadow-xl shadow-primary/5 border border-primary/10">
+<p class="text-lg italic font-medium leading-relaxed mb-8">"Mình rất ưng ý với độ co giãn của bỉm Gooby. Bé tập bò, tập đi vận động thoải mái mà không bị tràn hay lằn bụng."</p>
+<div class="flex items-center gap-4">
+<img class="w-14 h-14 rounded-full object-cover border-2 border-secondary" data-alt="Portrait of a smiling Vietnamese mother" src="images/mom2.jpg"/>
+<div>
+<div class="font-headline font-bold text-on-surface">Mẹ Thu Trang</div>
+<div class="text-sm text-on-surface-variant">Hà Nội</div>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-low p-8 rounded-[40px] flex flex-col justify-between">
+<p class="text-lg italic font-medium leading-relaxed mb-8">"Bỉm mềm như bông vậy đó. Shop giao hàng siêu nhanh, đóng gói rất cẩn thận. Chắc chắn sẽ ủng hộ Gooby dài dài."</p>
+<div class="flex items-center gap-4">
+<img class="w-14 h-14 rounded-full object-cover border-2 border-primary" data-alt="Portrait of a Vietnamese mother with her baby" src="images/mom3.jpg"/>
+<div>
+<div class="font-headline font-bold text-on-surface">Mẹ Ngọc Bích</div>
+<div class="text-sm text-on-surface-variant">Đà Nẵng</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Call to Action Footer Section -->
+<section class="py-24 max-w-7xl mx-auto px-8">
+<div class="kinetic-gradient rounded-[48px] p-12 md:p-24 text-center text-white relative overflow-hidden">
+<div class="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full -mr-32 -mt-32 blur-3xl"></div>
+<div class="relative z-10 space-y-8 max-w-2xl mx-auto">
+<h2 class="text-4xl md:text-5xl font-headline font-black leading-tight">Nhận Quà Tặng Cho Bé <br/>Từ Gooby</h2>
+<p class="text-lg opacity-90">Đăng ký nhận mẫu thử miễn phí và voucher giảm giá 20% cho đơn hàng đầu tiên của mẹ.</p>
+<div class="flex flex-col md:flex-row gap-4 max-w-md mx-auto pt-4">
+<input class="flex-1 px-8 py-4 rounded-full border-none text-on-surface font-medium focus:ring-4 focus:ring-white/20 transition-all" placeholder="Email của mẹ" type="email"/>
+<button class="bg-on-background text-white px-10 py-4 rounded-full font-headline font-bold hover:bg-stone-800 transition-colors">Nhận Ngay</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full rounded-t-[32px] bg-stone-100 dark:bg-stone-950">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 py-16 w-full max-w-7xl mx-auto">
+<div class="space-y-4 mb-8 md:mb-0">
+<div class="text-xl font-bold text-primary font-headline">Gooby</div>
+<p class="text-stone-500 max-w-xs font-['Manrope'] text-sm tracking-wide">Đồng hành cùng mẹ trong hành trình chăm sóc bé yêu khôn lớn.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-x-12 gap-y-4">
+<a class="text-stone-500 hover:text-primary hover:underline transition-all font-['Manrope'] text-sm tracking-wide" href="#">Chính sách bảo mật</a>
+<a class="text-stone-500 hover:text-primary hover:underline transition-all font-['Manrope'] text-sm tracking-wide" href="#">Điều khoản dịch vụ</a>
+<a class="text-stone-500 hover:text-primary hover:underline transition-all font-['Manrope'] text-sm tracking-wide" href="#">Vận chuyển</a>
+<a class="text-stone-500 hover:text-primary hover:underline transition-all font-['Manrope'] text-sm tracking-wide" href="#">Đại lý</a>
+<a class="text-stone-500 hover:text-primary hover:underline transition-all font-['Manrope'] text-sm tracking-wide" href="#">Instagram</a>
+<a class="text-stone-500 hover:text-primary hover:underline transition-all font-['Manrope'] text-sm tracking-wide" href="#">Liên hệ</a>
+</div>
+<div class="mt-12 md:mt-0 pt-8 md:pt-0 border-t md:border-t-0 border-stone-200 w-full md:w-auto text-center md:text-right">
+<p class="text-stone-500 font-['Manrope'] text-sm tracking-wide">© 2024 Gooby Baby Care. All rights reserved.</p>
+</div>
+</div>
+</footer>
+</body></html>
